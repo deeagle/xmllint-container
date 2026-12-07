@@ -1,0 +1,6 @@
+<!-- https://www.w3schools.com/xml/xml_dtd_intro.asp -->
+<!ELEMENT note (to,from,heading,body)>
+<!ELEMENT to (#PCDATA)>
+<!ELEMENT from (#PCDATA)>
+<!ELEMENT heading (#PCDATA)>
+<!ELEMENT body (#PCDATA)>
