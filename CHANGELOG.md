@@ -1,5 +1,7 @@
 # Semantic Versioning Changelog
 
+## [1.1.10](https://github.com/deeagle/xmllint-container/compare/v1.1.9...v1.1.10) (2026-12-07)
+
 ## [1.1.9](https://github.com/deeagle/xmllint-container/compare/v1.1.8...v1.1.9) (2026-11-16)
 
 ## [1.1.8](https://github.com/deeagle/xmllint-container/compare/v1.1.7...v1.1.8) (2026-10-26)
