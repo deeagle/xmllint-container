@@ -6,10 +6,11 @@ on:
       - main
 
 jobs:
-  test:
+  build-and-test-files:
+    name: Build and test files (DTD, XSD, XSLT)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Build Docker image
         run: make build/local
