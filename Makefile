@@ -1,3 +1,9 @@
+.ONESHELL:
+SHELL := /usr/bin/env
+.SHELLFLAGS := bash -euo pipefail -c
+.SUFFIXES:
+.DEFAULT_GOAL := ci
+
 CONTAINER_NAME := xmllint-container
 
 PHONY: build/local
