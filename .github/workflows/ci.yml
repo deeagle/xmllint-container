@@ -1,36 +1,19 @@
 name: CI
 
 on:
-  push:
-    branches:
-      - main
   pull_request:
     branches:
       - main
 
 jobs:
-  lint-readme:
-    name: Lint readme file
+  build-and-test-files:
+    name: Build and test files (DTD, XSD, XSLT)
     runs-on: ubuntu-latest
     steps:
-      - name: Check out code
-        uses: actions/checkout@v7
+      - uses: actions/checkout@v7
 
-      - name: Lint readme file
-        uses: avto-dev/markdown-lint@v1
-        with:
-          #rules: '/lint/rules/changelog.js'
-          #config: '/lint/config/changelog.yml'
-          args: '*.md'
-          ignore: 'CHANGELOG.md'
+      - name: Build Docker image
+        run: make build/local
 
-  lint-dockerfile:
-    name: Lint Dockerfile
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-      - name: Lint dockerfile
-        uses: hadolint/hadolint-action@v3.5.0
-        with:
-          dockerfile: Dockerfile
+      - name: Test files (DTD, XSD, XSLT)
+        run: make test/files

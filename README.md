@@ -37,6 +37,14 @@ You can check your different formats via the following example commands:
   xsltproc file.xsl
   ```
 
+## Running Local Tests
+
+A `Makefile` is provided to build and run the tests locally. The test suite validates DTD, XSD, and XSLT processing:
+
+```bash
+make test/files
+```
+
 ## Weblinks
 
 - [CHANGELOG](CHANGELOG.md)
